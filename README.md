@@ -1,1 +1,1 @@
-Canva System Design of Backend and Frontend. 
+Canva System Design of Backend and Frontend. The copyright to all the images used is reserved to the Canva organization and their engineering blogs.
